@@ -1,35 +1,24 @@
-# Gestion-de-biblioteca
-Este proyecto simula un rol de desarrollador en "API Ltda." para la Biblioteca Nacional. Incluye la gestión de catálogos de libros mediante Postman y Python, la mejora y traducción de un software de geolocalización usando la API de GraphHopper, y el control de versiones con su respectiva documentación.
-Este proyecto consiste en un script en Python que utiliza la API de GraphHopper para obtener coordenadas geográficas y calcular rutas entre dos ubicaciones. El objetivo es aplicar mejoras al software de geolocalización como parte de la evaluación académica.
+# Estrategia de Transformación Digital y Colaboración Corporativa — BioTec Andes
 
-## Mejoras implementadas
+Este proyecto consolida una propuesta e implementación de colaboración corporativa para **BioTec Andes** (soluciones biotecnológicas aplicadas al sector agrícola), orientada a resolver cuellos de botella de comunicación entre laboratorios y centros operativos distribuidos. Incluye el análisis comparativo y despliegue de **Jitsi Meet** en **AWS EC2**, la automatización de salas, membresías y mensajes en **Cisco Webex** mediante **Python** y **Postman**, y la integración de un **widget de atención** en un portal web servido con **Nginx**.
 
-- Interacción en español
-- Redondeo de valores numéricos (distancia y duración)
-- Opción para salir del programa con "s" o "salir"
-- Impresión de instrucciones del viaje en español
+## Componentes Implementados
+- Análisis comparativo técnico-económico de plataformas de colaboración y selección de **Jitsi Meet**
+- Despliegue de **Jitsi Meet** sobre **AWS EC2** (Ubuntu Server 22.04 LTS) con configuración de puertos, sala de espera (Lobby), contraseña y cifrado extremo a extremo (E2EE)[cite: 1]
+- Script interactivo en **Python** (`menu_webex_biotec.py`) con menú en consola para crear salas, agregar usuarios y enviar mensajes vía API REST de Webex[cite: 1]
+- Registro de bot corporativo (`Bot_Lopez_Mena_Munoz`) y prueba de envío de mensajes mediante **Postman**[cite: 1]
+- Portal web corporativo con widget de **Webex** desplegado sobre **Nginx** en AWS[cite: 1]
 
 ## Requisitos
+- **Python 3** instalado y librería `requests` (`pip install requests`)[cite: 1]
+- Conexión a internet[cite: 1]
+- Token de acceso de **Cisco Webex** (desde Webex for Developers) y cuenta/entorno en **AWS EC2** con Ubuntu Server 22.04 LTS / Nginx para las pruebas de infraestructura[cite: 1]
 
-- Python 3 instalado
-- Conexión a internet
-- Clave API de GraphHopper (gratuita desde [graphhopper.com](https://graphhopper.com))
+## Ejecución del Script
+Abre una terminal y clona el repositorio ejecutando los siguientes comandos:
 
-## Ejecución del scrip
-Abre una terminal y clona el repositorio oficial ejecutando los siguientes comandos:
-
-https://github.com/
-git clone https://github.com/jumunozquinteros/Gestion-de-biblioteca.git
-cd gestion-de-biblioteca
-
+```bash
+git clone [https://github.com/jumunozquinteros/Gestion-de-biblioteca.git](https://github.com/jumunozquinteros/Gestion-de-biblioteca.git)
 cd Gestion-de-biblioteca
 pip install requests
-python graphhopper_parse_json_4.py
-
-## Autor
-
-Vanessa Mena
-Sebastian Lopez
-Jose Munoz
-Estudiante de Ingenieria en Conectividad y Redes  
-DuocUC – Octubre 2026
+python menu_webex_biotec.py
