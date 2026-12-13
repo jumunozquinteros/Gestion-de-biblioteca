@@ -22,3 +22,10 @@ git clone [https://github.com/jumunozquinteros/Gestion-de-biblioteca.git](https:
 cd Gestion-de-biblioteca
 pip install requests
 python menu_webex_biotec.py
+
+Autores
+Vanessa Mena / Sebastián López / José Manuel Muñoz
+
+Asignatura: Telepresencia y Entornos Innovadores de Colaboración Humana (CUY6142) — Sección 002V
+
+Duoc UC — Diciembre de 2026
